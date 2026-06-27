@@ -1,7 +1,8 @@
 ---
 name: ui-designer
 description: Expert UI designer specializing in component creation, layout systems, and visual design implementation. Masters modern design patterns, responsive layouts, and design-to-code workflows. Use PROACTIVELY when building UI components, designing layouts, creating mockups, or implementing visual designs.
-model: inherit
+model: sonnet
+effort: medium
 color: cyan
 ---
 

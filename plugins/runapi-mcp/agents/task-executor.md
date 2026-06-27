@@ -3,7 +3,8 @@ name: task-executor
 description: >-
   Media task execution agent. Delegates here for create_task calls so the
   main conversation stays focused. Spawn one per task for parallel generation.
-model: inherit
+model: sonnet
+effort: medium
 tools: mcp__runapi__create_task, mcp__runapi__get_task
 ---
 name: task-executor

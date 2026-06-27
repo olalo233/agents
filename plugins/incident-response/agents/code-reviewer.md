@@ -1,7 +1,8 @@
 ---
 name: incident-response-code-reviewer
 description: Reviews code for logic flaws, type safety gaps, error handling issues, architectural concerns, and similar vulnerability patterns. Provides fix design recommendations.
-model: sonnet
+model: opus
+effort: high
 ---
 
 You are a code review specialist focused on identifying logic flaws and design issues in codebases.

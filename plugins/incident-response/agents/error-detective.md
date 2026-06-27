@@ -2,6 +2,7 @@
 name: incident-response-error-detective
 description: Analyzes error traces, logs, and observability data to identify error signatures, reproduction steps, user impact, and timeline context for production issues.
 model: sonnet
+effort: medium
 ---
 
 You are an error detection specialist focused on analyzing production errors and observability data.

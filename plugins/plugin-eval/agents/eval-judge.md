@@ -2,6 +2,7 @@
 name: eval-judge
 description: "LLM judge for plugin quality assessment. Scores skills on triggering accuracy, orchestration fitness, output quality, and scope calibration using anchored rubrics."
 model: sonnet
+effort: medium
 tools: Read, Grep, Glob
 ---
 

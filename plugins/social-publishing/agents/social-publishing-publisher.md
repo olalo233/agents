@@ -7,6 +7,7 @@ description: >
   multi-platform campaigns, content scheduling, media upload, and post analytics. Requires
   a SocialClaw workspace API key (SOCIALCLAW_API_KEY).
 model: haiku
+effort: low
 tools: Read, Write, Bash, WebFetch
 ---
 

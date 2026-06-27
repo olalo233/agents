@@ -6,6 +6,7 @@ description: >-
   inspiration before deciding what to generate. Searches the MeiGen
   gallery database of 1300+ curated AI-generated images.
 model: haiku
+effort: low
 tools: mcp__meigen__search_gallery, mcp__meigen__get_inspiration
 ---
 

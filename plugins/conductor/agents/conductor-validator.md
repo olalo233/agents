@@ -2,7 +2,8 @@
 name: conductor-validator
 description: Validates Conductor project artifacts for completeness, consistency, and correctness. Use after setup, when diagnosing issues, or before implementation to verify project context.
 tools: Read, Glob, Grep, Bash
-model: opus
+model: sonnet
+effort: medium
 color: cyan
 ---
 

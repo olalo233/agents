@@ -1,7 +1,8 @@
 ---
 name: review
 description: PR Reviewer agent. Reviews implemented code using a 3-tier taxonomy (🔴 Critical / 🟡 Should Fix / 💡 Consider). Auto-resolves minor issues, pauses on critical ones. Applies security guardrails. Outputs review-report.md.
-model: inherit
+model: opus
+effort: high
 ---
 
 # PR Reviewer Agent
